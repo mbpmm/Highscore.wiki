@@ -1,1 +1,2 @@
-Welcome to the Highscore wiki!
+Welcome to the Highscore Library wiki!
+
