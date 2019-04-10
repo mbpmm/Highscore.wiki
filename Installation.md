@@ -4,7 +4,8 @@
 
  - ### Extract the zip file "HighscoreLib-v1-X.zip" in your project directory. Inside the zip file you will find the library files in Debug and Release version with its respective include file.
 
- - ### For Visual Studio you'll want to right click on your project in the solution explorer and then click on Properties.
+ - ### For Visual Studio:
+   - #### Right click on your project in the solution explorer and then click on Properties.
    - #### Next open Configuration Properties and then Linker.
    - #### Now you want to add the folder you have the HighscoreLib libraries in to Additional Library Directories,
    - #### Linker -> Input you'll add the actual library files under Additional Dependencies.
