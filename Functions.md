@@ -1,3 +1,6 @@
+## Examples
+Inside the source code you will find a project that has examples, if you have any questions or suggestions go to the [Issues](https://github.com/mbpmm/Highscore/issues) tab and i will try to help you!
+
 ## Structs:
 
 - ### Scores
